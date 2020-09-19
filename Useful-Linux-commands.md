@@ -10,3 +10,8 @@
    4 -rw-r--r-- 1 akshath akshath 54 Sep  3 21:28 README.md
    0 drwxr-xr-x 1 akshath akshath 26 Sep  3 21:26 week-1
    ```
+1. To change directory use ```cd```
+   ```
+   akshath@penguin:~/asquare$ cd mycalendar1/
+   ```
+   
