@@ -18,4 +18,7 @@
    ```
    akshath@penguin:~/asquare/mycalendar1$ vim mycalendar1.py
    ```
-   
+1. To back to previous directory, use ```cd ..```
+   ```
+   akshath@penguin:~/asquare/mycalendar1$ cd ..
+   ```    
