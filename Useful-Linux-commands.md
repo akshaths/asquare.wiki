@@ -14,4 +14,8 @@
    ```
    akshath@penguin:~/asquare$ cd mycalendar1/
    ```
+1. To create a file use the vim editor ```vim```
+   ```
+   akshath@penguin:~/asquare/mycalendar1$ vim mycalendar1.py
+   ```
    
