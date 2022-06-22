@@ -19,7 +19,7 @@
    akshath@penguin:~/asquare$ git push origin master 
    ```
 
-6. The term "git add ." is used before git log
+6. The term "git add." is used before git log
    ```
    akshathsureshkumar@Akshaths-MacBook-Pro practice-projects % git add .
    ```
