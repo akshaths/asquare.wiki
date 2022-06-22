@@ -10,7 +10,7 @@
    ```
    akshath@penguin:~/asquare$ git log
    ```
-4. The ```git``` status command displays the state of the working directory and the staging area
+4. The ```git status``` command displays the state of the working directory and the staging area
    ```
    akshath@penguin:~/asquare$ git status
    ```
