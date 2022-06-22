@@ -14,12 +14,12 @@
    ```
    akshath@penguin:~/asquare$ git status
    ```
-5. The term "git origin master" is used in the context of a remote repository
+5. The term ```git origin master``` is used in the context of a remote repository
    ```
    akshath@penguin:~/asquare$ git push origin master 
    ```
 
-6. The term "git add." is used before git log
+6. The term ```git add.``` is used before git log
    ```
    akshathsureshkumar@Akshaths-MacBook-Pro practice-projects % git add .
    ```
