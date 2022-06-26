@@ -2,7 +2,7 @@
  ```
  git clone git@github.com:akshaths/asquare.git
  ```
-2. The ```git commit command``` is used to save your changes to the local repository. 
+2. The ```git commit``` command is used to save your changes to the local repository. 
  ```
  akshath@penguin:~/asquare$ git commit . -m 'Fixing the typo'
  ```
